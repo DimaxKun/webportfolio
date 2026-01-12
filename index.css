@@ -38,6 +38,16 @@ body {
     object-fit:cover;
 }
 
+.project-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+    cursor: pointer;
+}
+
 .project-card img {
     height: 200px;
     object-fit:scale-down;
@@ -55,6 +65,12 @@ body {
 
 .social-icon{
     font-size: 2rem;
+}
+
+.btn:hover {
+    background-color: white !important;
+    color: var(--bs-primary) !important;
+    border-color: var(--bs-primary) !important;
 }
 
 #footer {
