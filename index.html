@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Capstone 1 | Developer Portfolio</title>
+
+    <link rel="stylesheet" href="./index.css">
+
+    <!-- FontAwesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+</head>
+
+<body class="work-sans bg-dark">
+
+    <!-- navbar start -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top bg-black">
+        <div class="container">
+            <a id="logo-img" class="navbar-brand" href="#landing">Mohammad Ali</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+                aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav ms-auto gap-3">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#landing">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#tools">Tools</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link me-3" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Landing page -->
+    <div class="container-fluid">
+
+        <div id="landing" class="row align-items-center py-5 text-center">
+
+            <div class="col-12 col-md-4 text-center mb-4">
+                <img id="profile-img" src="./images/graduation - college.JPG" class="img-fluid rounded-circle"
+                    alt="profile.png" />
+            </div>
+            <div class="col-12 col-md-8 gap-1 gap-lg-4 text-md-start text-light">
+                <h1 class="mb-3">Hi! I'm Mohammad Ali Dimacaling</h1>
+                <p>
+                    Full Stack Web Developer
+                </p>
+                <div>
+                    <a href="#projects"><button class="btn btn-primary">Explore My Projects</button></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Projects start -->
+    <div class="row mb-5 text-center mt-5 d-flex justify-content-center gap-5" id="projects">
+        <h1 class="text-light">Projects</h1>
+
+        <!-- Card E-commerce API -->
+        <div class="card col-12 col-lg-3 col-md-5 p-3 project-card">
+            <img src="./images/placeholder-img.jpg" class="img-fluid" alt="Car Customization" />
+            <h5 class="mt-3">E-commerce API Documentation</h5>
+            <p>
+                Dynamic E-Commerce Workflow Management. The system features dynamic routes for order processing,
+                real-time inventory updates, and secure user authentication. It also supports seamless automated order
+                reporting and comprehensive
+                product management.
+                Documented Backend API published
+                publicly using Postman.
+            </p>
+        </div>
+
+        <!-- Card Course Booking API -->
+        <div class="card col-12 col-lg-3 col-md-5 p-3 project-card">
+            <img src="./images/placeholder-img.jpg" class="img-fluid w-100" alt="Car Tuning" />
+            <h5 class="mt-3">Course Booking API Documentation</h5>
+            <p>
+                RESTful API for managing course enrollments, featuring user registration, authentication, and retrieval
+                of user details. Supports course creation, updates, archiving, activation, and student enrollment.
+                Publicly documented using Postman.
+            </p>
+        </div>
+
+        <!-- Card Course Booking App -->
+        <div class="card col-12 col-lg-3 col-md-5 p-3 project-card">
+            <img src="./images/placeholder-img.jpg" class="img-fluid w-100" alt="Car Tuning" />
+            <h5 class="mt-3">Course Booking App</h5>
+            <p>
+                A MERN-stack course enrollment system featuring user registration, authentication, and profile
+                management. Authenticated users can create, update, archive, and activate courses. The platform also
+                allows users to browse available
+                courses and enroll seamlessly.
+            </p>
+        </div>
+
+        <!-- Card E-commerce App -->
+        <div class="card col-12 col-lg-3 col-md-5 p-3 project-card">
+            <img src="./images/placeholder-img.jpg" class="img-fluid w-100" alt="Car Tuning" />
+            <h5 class="mt-3">E-commerce App</h5>
+
+            <p>
+                MERN E-Commerce Platform. The platform features dynamic product catalog with filtering and sorting,
+                real-time search, seamless cart updates, secure checkout, and a comprehensive admin dashboard with
+                real-time analytics and user management capabilities.
+            </p>
+        </div>
+
+        <!-- Card Airline Booking Mockup -->
+        <div class="card col-12 col-lg-3 col-md-5 p-3 project-card">
+            <img src="./images/placeholder-img.jpg" class="img-fluid w-100" alt="Car Tuning" />
+            <h5 class="mt-3">Airline Booking System Mockup</h5>
+            <p>
+                Side Project: Conceptual design showcasing an intuitive UI for flight search, seat selection, and
+                booking confirmation, focusing on user experience and workflow efficiency.
+            </p>
+        </div>
+
+        <!-- Card Airline Booking Prototype -->
+        <div class="card col-12 col-lg-3 col-md-5 p-3 project-card">
+            <img src="./images/placeholder-img.jpg" class="img-fluid w-100" alt="Car Tuning" />
+            <h5 class="mt-3">Airline Booking System Prototype</h5>
+            <p>
+                Side Project: Interactive prototype simulating end-to-end airline booking functionalities, including
+                flight search, reservation, payment processing, and real-time ticket management.
+            </p>
+        </div>
+    </div>
+
+    <!-- Show more button -->
+    <div class="d-flex justify-content-center mb-4">
+        <button class="btn btn-primary" data-bs-toggle="collapse" data-bs-target="#moreProjects"
+        aria-expanded="false">
+        Show More
+    </button>
+    </div>
+
+    <!-- Hidden Cards -->
+    <div class="collapse" id="moreProjects">
+        <div class="row d-flex justify-content-center gap-5 mt-3 mb-4">
+
+            <!-- Card Short Courses Capstone -->
+            <div class="card col-12 col-lg-3 col-md-5 p-3 project-card">
+                <img src="./images/placeholder-img.jpg" class="img-fluid w-100" alt="Car Tuning" />
+                <h5 class="mt-3">Short Courses Capstone</h5>
+                <p>
+                    Placeholder for your Short courses capstone project.
+                </p>
+            </div>
+            <!-- Card Short Courses Capstone -->
+            <div class="card col-12 col-lg-3 col-md-5 p-3 project-card">
+                <img src="./images/placeholder-img.jpg" class="img-fluid w-100" alt="Car Tuning" />
+                <h5 class="mt-3">Short Courses Capstone</h5>
+                <p>
+                    Placeholder for your Short courses capstone project.
+                </p>
+            </div>
+            <!-- Card Short Courses Capstone -->
+            <div class="card col-12 col-lg-3 col-md-5 p-3 project-card">
+                <img src="./images/placeholder-img.jpg" class="img-fluid w-100" alt="Car Tuning" />
+                <h5 class="mt-3">Short Courses Capstone</h5>
+                <p>
+                    Placeholder for your Short courses capstone project.
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- End of cards end -->
+
+    <!-- Tools Start -->
+    <section class="row text-center " id="tools">
+        <h1 class="my-5 text-light">Tools</h1>
+
+        <!-- Front End Tools -->
+        <div class="row">
+            <div class="col-12 col-lg-4 col-md-6 mb-4">
+                <h3 class="mb-3 text-light">Front End</h3>
+                <div class="d-flex justify-content-center gap-3 flex-wrap">
+                    <i class="text-light fa-brands fa-html5 social-icon-1"></i>
+                    <i class="text-light fa-brands fa-css3-alt social-icon-1"></i>
+                    <i class="text-light fa-brands fa-bootstrap social-icon-1"></i>
+                    <i class="text-light fa-brands fa-square-js social-icon-1"></i>
+                </div>
+            </div>
+
+            <!-- MERN Tools -->
+            <div class="col-12 col-lg-4 col-md-6 mb-4">
+                <h3 class="mb-3 text-light">MERN</h3>
+                <div class="d-flex justify-content-center gap-3 flex-wrap">
+
+                    <img class="icon-img" src="https://cdn.worldvectorlogo.com/logos/mongodb-icon-1-1.svg" alt="">
+                    <img class="icon-img bg-white rounded-circle"
+                        src="https://cdn.worldvectorlogo.com/logos/expressjs.svg" alt="">
+                    <img class="icon-img"
+                        src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/React-icon.svg/1200px-React-icon.svg.png"
+                        alt="">
+                    <img class="icon-img bg-white rounded-3"
+                        src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Node.js_logo.svg/2560px-Node.js_logo.svg.png"
+                        alt="">
+                </div>
+            </div>
+            <!-- Other Tools -->
+            <div class="col-12 col-lg-4 col-md-12 mb-4">
+                <h3 class="mb-3 text-light">Other Tools</h3>
+                <div class="d-flex justify-content-center gap-3 flex-wrap">
+                    <img class="icon-img" src="https://www.svgrepo.com/show/303548/git-icon-logo.svg" alt="">
+                    <img class="icon-img" src="https://www.svgrepo.com/show/354202/postman-icon.svg" alt="">
+                    <img class="icon-img"
+                        src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Visual_Studio_Code_1.35_icon.svg/960px-Visual_Studio_Code_1.35_icon.svg.png?20210804221519"
+                        alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Tools End -->
+
+    <!-- Join Map & Contact Form -->
+    <div id="contact" class="row">
+        <h1 class="mt-5 text-center text-light">Contact Us</h1>
+        <!-- Map Start -->
+        <div id="map" class="col-12 col-md-6 d-flex justify-content-center">
+            <div class="col-12 col-md-10 p-3 pb-5">
+                <div id="map-embed" class=" ratio ratio-4x3">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d61241.05187486076!2d120.51197629339622!3d16.39606934097438!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3391a16879def13f%3A0x8edef534be3a75c0!2sBaguio%2C%20Benguet!5e0!3m2!1sen!2sph!4v1768135355972!5m2!1sen!2sph"
+                        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+        <!-- Map End -->
+
+        <!-- Contact Form start -->
+        <div class="col-12 col-md-6 d-flex justify-content-center justify-content-md-start" id="contact-form">
+            <div class="col-12 col-md-10 p-3">
+                <form id="form-col" class="bg-black p-3 rounded-2 shadow">
+                    <div class="mb-2">
+                        <label class="form-label text-white small mb-1">Name</label>
+                        <input type="text" class="form-control form-control-sm" placeholder="Name" required />
+                    </div>
+
+                    <div class="mb-2">
+                        <label class="form-label text-white small mb-1">Email address</label>
+                        <input type="email" class="form-control form-control-sm" placeholder="name@example.com"
+                            required />
+                    </div>
+
+                    <div class="mb-2">
+                        <label class="form-label text-white small mb-1">Contact Number</label>
+                        <input type="number" class="form-control form-control-sm" placeholder="+63 900 000 0000"
+                            required />
+                    </div>
+
+                    <div class="mb-2">
+                        <label class="form-label text-white small mb-1">Concern</label>
+                        <select class="form-select form-select-sm" required>
+                            <option value="option1" selected>Option 1</option>
+                            <option value="option2">Option 2</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label text-white small mb-1">Message</label>
+                        <textarea class="form-control form-control-sm" rows="5" required></textarea>
+                    </div>
+
+                    <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="modal"
+                        data-bs-target="#modalDiv">
+                        Send Email
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <div class="modal fade" id="modalDiv" tabindex="-1" aria-labelledby="modalDivLabel" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="modalDivLabel">
+                            Thank you for messaging us!
+                        </h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">We will get to you shortly!</div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">
+                            Close
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Contact section end -->
+
+    <!-- Footer start -->
+    <div id="footer" class="container-fluid bg-black pt-3">
+        <!-- Socials Start -->
+        <div id="social" class="row">
+
+            <div id="icons" class="d-flex justify-content-center gap-3 mb-1">
+                <!-- Facebook Logo -->
+                <a href="https://www.facebook.com/" target="_blank" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook text-light social-icon"></i>
+                </a>
+
+                <!-- LinkedIn Logo -->
+                <a href="https://www.linkedin.com/" target="_blank" aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin text-light social-icon"></i></a>
+
+                <!-- GitHub Logo -->
+                <a href="https://github.com/" target="_blank" aria-label="Github"><i
+                        class="fa-brands fa-github text-light social-icon"></i></a>
+
+                <!-- X Logo -->
+                <a href="https://x.com/" target="_blank" aria-label="X"><i
+                        class="fa-brands fa-x-twitter text-light social-icon"></i></a>
+            </div>
+        </div>
+        <!-- Socials End -->
+        <div class="text-light text-center py-2">
+            <p class="my-auto">&copy; All Rights Reserved 2025</p>
+        </div>
+    </div>
+    <!-- Footer end -->
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous">
+    </script>
+
+</body>
+</html>
